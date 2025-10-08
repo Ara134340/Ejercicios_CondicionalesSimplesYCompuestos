@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\bin\Debug\net8.0\Condicional_1.exe
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\bin\Debug\net8.0\Condicional_1.deps.json
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\bin\Debug\net8.0\Condicional_1.runtimeconfig.json
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\bin\Debug\net8.0\Condicional_1.dll
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\bin\Debug\net8.0\Condicional_1.pdb
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\Condicional_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\Condicional_1.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\Condicional_1.AssemblyInfo.cs
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\Condicional_1.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\Condicional_1.dll
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\refint\Condicional_1.dll
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\Condicional_1.pdb
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\Condicional_1.genruntimeconfig.cache
+C:\Users\HP\source\repos\Condicional_1\Condicional_1\obj\Debug\net8.0\ref\Condicional_1.dll
